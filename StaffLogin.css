@@ -1,0 +1,28 @@
+.staff-login-container {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #1e3c72 100%);
+  background-size: 200% 200%;
+  animation: gradientShift 20s ease infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.staff-icon {
+  color: #4a90e2;
+}
+
+.staff-submit-button {
+  background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+  box-shadow: 0 4px 15px rgba(74, 144, 226, 0.4);
+}
+
+.staff-submit-button:hover {
+  box-shadow: 0 6px 20px rgba(74, 144, 226, 0.5);
+}
+
